@@ -13,11 +13,11 @@ It was at-home-tools' `nascred` package until shared packages got repositories o
 ## Using it
 
 ```text
-require github.com/romaine-life/nascred v0.1.0
+require forgejo.romaine.life/romaine-life/nascred v0.1.0
 ```
 
 ```go
-import "github.com/romaine-life/nascred"
+import "forgejo.romaine.life/romaine-life/nascred"
 ```
 
 ## Testing
