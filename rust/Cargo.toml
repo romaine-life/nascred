@@ -2,7 +2,23 @@
 name = "nascred"
 version = "0.1.0"
 edition = "2024"
-description = "The Rust crate for nascred, beside the Go package, which it takes over a part at a time (ATT-52)"
+description = "Signs a Windows logon in to the NAS: the Go package nascred in Rust (ATT-83, ATT-52)"
 license = "MIT"
 repository = "https://forgejo.romaine.life/romaine-life/nascred"
 publish = false
+
+[dependencies]
+# The NAS password's read from OpenBao (password_ctx), the one place it is.
+nas-admin = { git = "https://forgejo.romaine.life/romaine-life/nas-admin", tag = "v0.1.8" }
+# The Cancel a password read ends with.
+netclient = { git = "https://forgejo.romaine.life/romaine-life/netclient", tag = "v0.1.4" }
+
+[target.'cfg(windows)'.dependencies]
+# Windows' messages as Go words them.
+netfs = { git = "https://forgejo.romaine.life/romaine-life/netfs", tag = "v0.1.5" }
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Security_Credentials", "Win32_System_RemoteDesktop", "Win32_System_Threading"] }
+
+[dev-dependencies]
+# The comparison with Go reads the cases Go recorded (src/compare.rs).
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
