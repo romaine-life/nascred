@@ -3,7 +3,7 @@ module forgejo.romaine.life/romaine-life/nascred
 go 1.26.1
 
 require (
-	forgejo.romaine.life/romaine-life/nas-admin v0.1.6
+	forgejo.romaine.life/romaine-life/nas-admin v0.1.8
 	golang.org/x/sys v0.50.0
 )
 
