@@ -3,12 +3,12 @@ module forgejo.romaine.life/romaine-life/nascred
 go 1.26.1
 
 require (
-	forgejo.romaine.life/romaine-life/nas-admin v0.1.2
+	forgejo.romaine.life/romaine-life/nas-admin v0.1.3
 	golang.org/x/sys v0.50.0
 )
 
 require (
-	forgejo.romaine.life/romaine-life/auth-client v0.1.1 // indirect
+	forgejo.romaine.life/romaine-life/auth-client v0.1.2 // indirect
 	forgejo.romaine.life/romaine-life/netclient v0.1.2 // indirect
 	github.com/99designs/go-keychain v0.0.0-20191008050251-8e49817e8af4 // indirect
 	github.com/99designs/keyring v1.2.2 // indirect
