@@ -13,7 +13,7 @@ import (
 	"time"
 	"unsafe"
 
-	nas "forgejo.romaine.life/ordos/nas-admin"
+	nas "forgejo.romaine.life/ix/nas-admin"
 	"golang.org/x/sys/windows"
 )
 

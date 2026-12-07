@@ -75,7 +75,7 @@ checksum = "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0"
 [[package]]
 name = "auth-client"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/auth-client?tag=v0.1.11#d1937bfdedf82ceca02038a5491f874c22f85690"
+source = "git+https://forgejo.romaine.life/ix/auth-client?tag=v0.1.11#d1937bfdedf82ceca02038a5491f874c22f85690"
 dependencies = [
  "base64",
  "fastrand",
@@ -868,7 +868,7 @@ dependencies = [
 [[package]]
 name = "gojson"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/gojson?tag=v0.1.0#def8d9d9c4c131876fff612f879ad99a5e05a18e"
+source = "git+https://forgejo.romaine.life/ix/gojson?tag=v0.1.0#def8d9d9c4c131876fff612f879ad99a5e05a18e"
 dependencies = [
  "base64",
  "serde",
@@ -878,7 +878,7 @@ dependencies = [
 [[package]]
 name = "goos"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/goos?tag=v0.1.8#4ae26578fbf157609209c452b15fd9f12f890dfa"
+source = "git+https://forgejo.romaine.life/ix/goos?tag=v0.1.8#4ae26578fbf157609209c452b15fd9f12f890dfa"
 dependencies = [
  "gopath",
  "libc",
@@ -888,7 +888,7 @@ dependencies = [
 [[package]]
 name = "gopath"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/gopath?tag=v0.1.4#9b85cb307481a43fcb0d4b0823b0a67f7a3a4b08"
+source = "git+https://forgejo.romaine.life/ix/gopath?tag=v0.1.4#9b85cb307481a43fcb0d4b0823b0a67f7a3a4b08"
 dependencies = [
  "gostrings",
  "windows-sys 0.61.2",
@@ -897,12 +897,12 @@ dependencies = [
 [[package]]
 name = "gostrings"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/gostrings?tag=v0.1.4#0cfa9cbfa783b97826a1e70c20c684c9e9447a2b"
+source = "git+https://forgejo.romaine.life/ix/gostrings?tag=v0.1.4#0cfa9cbfa783b97826a1e70c20c684c9e9447a2b"
 
 [[package]]
 name = "gotime"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/gotime?tag=v0.1.5#3a370f54bb0d888311bc33254c73b3c3d6940047"
+source = "git+https://forgejo.romaine.life/ix/gotime?tag=v0.1.5#3a370f54bb0d888311bc33254c73b3c3d6940047"
 dependencies = [
  "gojson",
  "serde",
@@ -1374,7 +1374,7 @@ dependencies = [
 [[package]]
 name = "nas-admin"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/nas-admin?tag=v0.1.13#3e5646e85f2e654f5a0057ec1980d7f4a49bb126"
+source = "git+https://forgejo.romaine.life/ix/nas-admin?tag=v0.1.13#3e5646e85f2e654f5a0057ec1980d7f4a49bb126"
 dependencies = [
  "auth-client",
  "gojson",
@@ -1405,7 +1405,7 @@ dependencies = [
 [[package]]
 name = "netclient"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/netclient?tag=v0.1.8#dde84620377d58dc534845c5525075a74b2e1456"
+source = "git+https://forgejo.romaine.life/ix/netclient?tag=v0.1.8#dde84620377d58dc534845c5525075a74b2e1456"
 dependencies = [
  "bytes",
  "fastrand",
@@ -1428,7 +1428,7 @@ dependencies = [
 [[package]]
 name = "netfs"
 version = "0.1.0"
-source = "git+https://forgejo.romaine.life/ordos/netfs?tag=v0.1.10#f1ccbf05e417dd12041c49157cb4c08a30745c6b"
+source = "git+https://forgejo.romaine.life/ix/netfs?tag=v0.1.10#f1ccbf05e417dd12041c49157cb4c08a30745c6b"
 dependencies = [
  "goos",
  "gopath",

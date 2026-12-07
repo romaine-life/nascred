@@ -4,7 +4,7 @@ Signs a Windows logon in to the NAS: it writes the NelsonNAS credential for that
 OpenBao's `nas/automation`, and proves it with a read. home-sync signs in each half of a desktop logon
 with it, and log-ship, a task with a logon of its own when it runs with the PC's password, signs in
 that logon ([AHT-181](https://openproject.home.romaine.life/wp/AHT-181)). Windows only; it reads the
-password through [nas-admin](https://forgejo.romaine.life/ordos/nas-admin).
+password through [nas-admin](https://forgejo.romaine.life/ix/nas-admin).
 
 It was at-home-tools' `nascred` package until shared packages got repositories of their own
 ([AGT-85](https://openproject.home.romaine.life/wp/AGT-85),
