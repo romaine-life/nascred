@@ -9,13 +9,13 @@ publish = false
 
 [dependencies]
 # The NAS password's read from OpenBao (password_ctx), the one place it is.
-nas-admin = { git = "https://forgejo.romaine.life/ix/nas-admin", tag = "v0.1.13" }
+nas-admin = { git = "https://forgejo.romaine.life/ix/nas-admin", tag = "v0.1.17" }
 # The Cancel a password read ends with.
-netclient = { git = "https://forgejo.romaine.life/ix/netclient", tag = "v0.1.8" }
+netclient = { git = "https://forgejo.romaine.life/ix/netclient" }
 
 [target.'cfg(windows)'.dependencies]
 # Windows' messages as Go words them.
-netfs = { git = "https://forgejo.romaine.life/ix/netfs", tag = "v0.1.10" }
+netfs = { git = "https://forgejo.romaine.life/ix/netfs" }
 windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Security_Credentials", "Win32_System_RemoteDesktop", "Win32_System_Threading"] }
 
 [dev-dependencies]
