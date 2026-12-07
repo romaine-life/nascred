@@ -1,11 +1,8 @@
-//! nascred in Rust: signs a logon in to the NAS. It writes the NelsonNAS credential for
-//! that logon only, from OpenBao's nas/automation, and proves it with a read. The Go
-//! package beside it (ATT-83, ATT-52) stays until its last Go user (home-sync, log-ship)
-//! has converted; each part here is compared with it (`compare.rs`,
-//! side_by_side_windows_test.go).
+//! nascred: signs a logon in to the NAS. It writes the NelsonNAS credential for that logon
+//! only, from OpenBao's nas/automation, and proves it with a read (ATT-83).
 //!
 //! The sign-in ([`SignIn`]) runs anywhere; the calls on Windows' credential store and
-//! session ([`exists`], [`write`], [`desktop`]) are Windows only, as the Go package is.
+//! session ([`exists`], [`write`], [`desktop`]) are Windows only.
 
 use std::fmt::Display;
 use std::time::{Duration, Instant};
@@ -101,6 +98,3 @@ pub use windows::{desktop, exists, write};
 
 #[cfg(test)]
 mod tests;
-
-#[cfg(test)]
-mod compare;
